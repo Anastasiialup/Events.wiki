@@ -1,4 +1,4 @@
-#Prerequisites
+Prerequisites
 - **Node.js** (recommended LTS version)
 - **MongoDB** (for database backend)
 - **NPM** (for packages)
@@ -30,6 +30,6 @@ npm run dev
 - **Frontend**: [http://localhost:5173/](http://localhost:5173/)
 - **Backend GraphQL API**: [http://localhost:3000/graphql](http://localhost:3000/graphql)
 
-#NeedHelp?
+NeedHelp?
 For support, contact: **[support@event-platform.com](mailto:support@event-platform.com)**
 You can report the issue or submit an idea via **GitHub Issues**.
