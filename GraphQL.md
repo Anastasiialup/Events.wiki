@@ -26,6 +26,6 @@ mutation CreateEvent($eventInput: EventInput!) {
 }
 ```
 
-#NeedHelp?
+NeedHelp?
 For support, contact: **support@event-platform.com**
 You can report the issue or submit an idea via **GitHub Issues**.
