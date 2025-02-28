@@ -1,6 +1,6 @@
 # Event Management Platform
 
-##Overview
+Overview
 Event Management Platform is a daily web platform for organizers and participants. It allows you to publish entries, register on them and arrange them.
 
 ## Key Features
