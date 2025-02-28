@@ -25,6 +25,6 @@ npm run storybook
 ```
 Доступ до Storybook: [http://localhost:6006/](http://localhost:6006/)
 
-## Need Help?  
-Для підтримки звертайтеся: **[support@event-platform.com](mailto:support@event-platform.com)**  
-Повідомити про помилку або запропонувати ідею можна через **GitHub Issues**.  
+#NeedHelp?
+For support, contact: **[support@event-platform.com](mailto:support@event-platform.com)**
+You can report the issue or submit an idea via **GitHub Issues**.
