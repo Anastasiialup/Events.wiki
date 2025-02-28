@@ -20,6 +20,6 @@ mongod
 The database will be created at the address:
 `mongodb://localhost:27017/event-platform`
 
-#NeedHelp?
+NeedHelp?
 For support, contact: **support@event-platform.com**
 You can report the issue or submit an idea via **GitHub Issues**.
